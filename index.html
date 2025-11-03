@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Daily Bread</title>
+  <meta name="description" content="A fresh Bible verse each visit — perfect for NFC keychains.">
+  <link rel="preload" href="verses.js" as="script">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main id="app" class="screen">
+    <div class="overlay">
+      <header class="topbar">
+        <span class="brand">Daily Bread</span>
+        <span class="dot"></span>
+      </header>
+
+      <section class="verse-card" role="region" aria-live="polite">
+        <p class="ref" id="ref">Loading…</p>
+        <blockquote id="text">Please wait…</blockquote>
+        <p class="translation">KJV</p>
+      </section>
+
+      <footer class="footer">
+        <div class="controls">
+          <button id="shuffleBtn" class="btn" aria-label="New verse">↻ New</button>
+          <button id="shareBtn" class="btn" aria-label="Share link">🔗 Share</button>
+          <button id="contrastBtn" class="btn" aria-label="Toggle contrast">☀︎/☾</button>
+        </div>
+        <small class="note">Tip: use <code>?mode=daily</code> for a “verse of the day”.</small>
+      </footer>
+    </div>
+  </main>
+  <script src="verses.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
